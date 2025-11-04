@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Tags Part 2</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #f9f9fb;
+      margin: 0;
+      padding: 20px;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 40px;
+    }
+
+    section {
+      background: #fff;
+      padding: 20px 25px;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      max-width: 900px;
+    }
+
+    h2 {
+      color: #0078d4;
+      border-bottom: 2px solid #0078d4;
+      padding-bottom: 5px;
+    }
+
+    code, kbd, samp, var {
+      background-color: #f2f2f2;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-family: monospace;
+    }
+
+    a {
+      color: #0078d4;
+      text-decoration: none;
+    }
+
+    a:hover {
+      text-decoration: underline;
+    }
+
+    button {
+      background: #0078d4;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #005fa3;
+    }
+
+    svg {
+      display: block;
+      margin-top: 10px;
+    }
+
+    details {
+      background: #f4f4f4;
+      padding: 10px;
+      border-radius: 6px;
+    }
+
+    progress, meter {
+      width: 200px;
+      height: 16px;
+    }
+
+    dialog {
+      border: 1px solid #ddd;
+      border-radius: 6px;
+      padding: 15px;
+      background: #fff;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+    }
+
+    footer, header, nav, main, section, aside, article {
+      display: block;
+      background-color: #f9f9f9;
+      padding: 10px;
+      border: 1px dashed #ccc;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>HTML Tags (Part 2 – Elements 35 to 46)</h1>
+
+  <section>
+    <h2>35. Div — &lt;div&gt;</h2>
+    <div style="background:#e8f4ff; padding:10px; border-radius:5px;">
+      This is a generic <code>&lt;div&gt;</code> container.
+    </div>
+  </section>
+
+  <section>
+    <h2>36. Semantic HTML Elements</h2>
+    <nav>Navigation section</nav>
+    <header>Header section</header>
+    <main>Main content area</main>
+    <section>Section content</section>
+    <article>Article content</article>
+    <aside>Sidebar content</aside>
+    <footer>Footer section</footer>
+  </section>
+
+  <section>
+    <h2>37. Canvas — &lt;canvas&gt;</h2>
+    <canvas id="demoCanvas" width="100" height="100" style="border:1px solid #ccc;"></canvas>
+    <script>
+      const c = document.getElementById("demoCanvas");
+      const ctx = c.getContext("2d");
+      ctx.fillStyle = "#0078d4";
+      ctx.fillRect(20, 20, 60, 60);
+    </script>
+  </section>
+
+  <section>
+    <h2>38. Button — &lt;button&gt;</h2>
+    <button onclick="alert('Button clicked!')">Click Me</button>
+  </section>
+
+  <section>
+    <h2>39. Details &lt;details&gt; and Summary &lt;summary&gt;</h2>
+    <details>
+      <summary>Click to expand</summary>
+      <p>This is additional hidden content revealed using the &lt;details&gt; tag.</p>
+    </details>
+  </section>
+
+  <section>
+    <h2>40. Meter — &lt;meter&gt;</h2>
+    <label>Progress: <meter value="2" min="0" max="10"></meter></label>
+  </section>
+
+  <section>
+    <h2>41. Progress — &lt;progress&gt;</h2>
+    <label>Loading: <progress value="45" max="100"></progress></label>
+  </section>
+
+  <section>
+    <h2>42. Noscript — &lt;noscript&gt;</h2>
+    <noscript>
+      Your browser does not support JavaScript or it’s disabled.
+    </noscript>
+  </section>
+
+  <section>
+    <h2>43. SVG — &lt;svg&gt;</h2>
+    <svg width="100" height="100">
+      <circle cx="50" cy="50" r="40" stroke="red" stroke-width="4" fill="#111" />
+    </svg>
+  </section>
+
+  <section>
+    <h2>44. Template — &lt;template&gt;</h2>
+    <template id="tpl">
+      <h3>Hidden Template</h3>
+      <p>This content is not displayed unless activated with JS.</p>
+    </template>
+    <p><i>(Use JavaScript to display it dynamically.)</i></p>
+  </section>
+
+  <section>
+    <h2>45. Time — &lt;time&gt;</h2>
+    <p>My birthday: <time datetime="2003-11-25">November 25, 2003</time></p>
+  </section>
+
+  <section>
+    <h2>46. Dialog — &lt;dialog&gt;</h2>
+    <dialog open>
+      <p>This is an open dialog box.</p>
+    </dialog>
+  </section>
+
+</body>
+</html>

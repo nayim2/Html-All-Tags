@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Media Elements</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background-color: #f8f9fa;
+      color: #333;
+      line-height: 1.6;
+      padding: 40px;
+    }
+
+    h2 {
+      color: #1976d2;
+      margin-top: 40px;
+      border-bottom: 2px solid #1976d2;
+      display: inline-block;
+      padding-bottom: 5px;
+    }
+
+    section {
+      margin-bottom: 40px;
+      background: #fff;
+      padding: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    }
+
+    img, video, iframe, object, embed, audio {
+      display: block;
+      margin: 15px auto;
+      border-radius: 8px;
+      max-width: 100%;
+    }
+
+    iframe {
+      border: none;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- 1️⃣ IMAGES -->
+  <section>
+    <h2>1. Image and Picture</h2>
+    <p>Basic image tag:</p>
+    <img src="assets/Certificate.png" alt="Certificate Example" width="300" />
+
+    <p>Responsive image using &lt;picture&gt;:</p>
+    <picture>
+      <source media="(max-width:650px)" srcset="assets/Certificate.png" />
+      <img src="assets/Certificate.png" alt="Responsive Example" width="300" />
+    </picture>
+  </section>
+
+  <!-- 2️⃣ AUDIO -->
+  <section>
+    <h2>2. Audio</h2>
+    <p>Audio control example:</p>
+    <audio controls>
+      <source src="assets/sample-audio.mp3" type="audio/mp3" />
+      Your browser does not support the audio element.
+    </audio>
+  </section>
+
+  <!-- 3️⃣ VIDEO -->
+  <section>
+    <h2>3. Video</h2>
+    <p>Video playback example:</p>
+    <video width="500" height="280" controls>
+      <source src="assets/sample-video.mp4" type="video/mp4" />
+      Your browser does not support the video tag.
+    </video>
+  </section>
+
+  <!-- 4️⃣ VIDEO WITH SUBTITLES -->
+  <section>
+    <h2>4. Video with Subtitles</h2>
+    <video width="500" height="280" controls>
+      <source src="assets/sample-video.mp4" type="video/mp4" />
+      <track src="assets/subtitles.vtt" kind="subtitles" srclang="en" label="English" />
+      Your browser does not support the video element.
+    </video>
+  </section>
+
+  <!-- 5️⃣ IFRAME (Embedding Other Pages or YouTube) -->
+  <section>
+    <h2>5. Iframe</h2>
+    <p>Embedding a local HTML file:</p>
+    <iframe src="3dbook/index.html" width="500" height="400"></iframe>
+
+    <p>Embedding a YouTube video:</p>
+    <iframe
+      width="560"
+      height="315"
+      src="https://www.youtube.com/embed/dQw4w9WgXcQ"
+      title="YouTube video player"
+      allow="accelerometer; autoplay; encrypted-media; gyroscope; picture-in-picture"
+      allowfullscreen>
+    </iframe>
+  </section>
+
+  <!-- 6️⃣ OBJECT -->
+  <section>
+    <h2>6. Object Tag</h2>
+    <p>Embedding an image using &lt;object&gt;:</p>
+    <object data="assets/Certificate.png" width="300" height="200">
+      <param name="autoplay" value="false">
+    </object>
+  </section>
+
+  <!-- 7️⃣ EMBED -->
+  <section>
+    <h2>7. Embed Tag</h2>
+    <p>Embedding an image or other media type:</p>
+    <embed src="assets/Certificate.png" type="image/png" width="400" height="300" />
+  </section>
+
+</body>
+</html>

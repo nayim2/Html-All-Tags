@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HTML Concepts Hub</title>
+
+  <style>
+    /* ======== GLOBAL STYLES ======== */
+    body {
+      font-family: "Poppins", Arial, sans-serif;
+      background: linear-gradient(135deg, #1e3c72, #2a5298);
+      color: #fff;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      height: 100vh;
+      margin: 0;
+      text-align: center;
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 30px;
+      letter-spacing: 1px;
+      text-shadow: 1px 1px 3px rgba(0,0,0,0.3);
+    }
+
+    /* ======== NAVIGATION LINKS ======== */
+    .nav-links {
+      display: flex;
+      flex-direction: column;
+      gap: 15px;
+    }
+
+    a {
+      text-decoration: none;
+      color: #fff;
+      background-color: rgba(255, 255, 255, 0.1);
+      padding: 12px 25px;
+      border-radius: 8px;
+      font-size: 1.1rem;
+      font-weight: 500;
+      transition: all 0.3s ease;
+      backdrop-filter: blur(5px);
+      border: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    a:hover {
+      background-color: #fff;
+      color: #2a5298;
+      transform: scale(1.05);
+      box-shadow: 0 4px 10px rgba(255,255,255,0.2);
+    }
+
+    footer {
+      position: absolute;
+      bottom: 20px;
+      font-size: 0.9rem;
+      opacity: 0.8;
+    }
+
+    @media (min-width: 600px) {
+      .nav-links {
+        flex-direction: row;
+        gap: 25px;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <h1>🌐 HTML Concepts Hub</h1>
+
+  <div class="nav-links">
+    <a href="text.html">Text</a>
+    <a href="elements.html">Elements</a>
+    <a href="form.html">Forms</a>
+    <a href="table.html">Table</a>
+    <a href="media.html">Media</a>
+  </div>
+
+  <footer>Created by <b>Nayim</b> | Learn HTML from Basics to Advanced 🚀</footer>
+
+</body>
+</html>

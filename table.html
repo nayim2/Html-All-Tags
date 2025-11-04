@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Table Example</title>
+  <style>
+    /* === TABLE STYLING === */
+    table {
+      border-collapse: collapse;
+      width: 60%;
+      margin: 40px auto;
+      font-family: Arial, sans-serif;
+      font-size: 16px;
+      text-align: center;
+      box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+    }
+
+    caption {
+      caption-side: top;
+      font-size: 20px;
+      font-weight: bold;
+      margin-bottom: 10px;
+      color: #333;
+      text-transform: uppercase;
+    }
+
+    th, td {
+      border: 1px solid #333;
+      padding: 10px 15px;
+    }
+
+    thead {
+      background-color: #1976d2;
+      color: white;
+    }
+
+    tbody tr:nth-child(even) {
+      background-color: #f2f2f2;
+    }
+
+    tbody tr:hover {
+      background-color: #e1f5fe;
+    }
+
+    tfoot {
+      background-color: #4caf50;
+      color: white;
+      font-weight: bold;
+    }
+
+    colgroup col:first-child {
+      background-color: #ffcdd2; /* Light Red */
+    }
+
+    colgroup col:nth-child(2) {
+      background-color: #ffe082; /* Light Yellow */
+    }
+
+    colgroup col:nth-child(3) {
+      background-color: #c8e6c9; /* Light Green */
+    }
+  </style>
+</head>
+<body>
+
+  <table>
+    <caption>Monthly Savings</caption>
+
+    <colgroup>
+      <col span="1">
+      <col span="1">
+      <col span="1">
+    </colgroup>
+
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Roll No</th>
+        <th>Age</th>
+      </tr>
+    </thead>
+
+    <tbody>
+      <tr>
+        <td>January</td>
+        <td>1</td>
+        <td>21</td>
+      </tr>
+      <tr>
+        <td>Nayim</td>
+        <td>7</td>
+        <td>20</td>
+      </tr>
+      <tr>
+        <td>Thendral</td>
+        <td>9</td>
+        <td>20</td>
+      </tr>
+    </tbody>
+
+    <tfoot>
+      <tr>
+        <td>Total</td>
+        <td>$180</td>
+        <td>3</td>
+      </tr>
+    </tfoot>
+  </table>
+
+</body>
+</html>

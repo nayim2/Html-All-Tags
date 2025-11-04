@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>HTML Tags Part 3 – Forms & Inputs</title>
+  <style>
+    body {
+      font-family: "Segoe UI", Roboto, Arial, sans-serif;
+      background-color: #f9f9fb;
+      margin: 0;
+      padding: 20px;
+      color: #222;
+      line-height: 1.6;
+    }
+
+    h1 {
+      text-align: center;
+      color: #333;
+      margin-bottom: 40px;
+    }
+
+    section {
+      background: #fff;
+      padding: 20px 25px;
+      margin: 20px auto;
+      border-radius: 10px;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+      max-width: 900px;
+    }
+
+    h2 {
+      color: #0078d4;
+      border-bottom: 2px solid #0078d4;
+      padding-bottom: 5px;
+      margin-top: 0;
+    }
+
+    form {
+      margin-top: 15px;
+    }
+
+    label {
+      font-weight: 500;
+      display: inline-block;
+      margin-top: 8px;
+    }
+
+    input,
+    select,
+    textarea {
+      padding: 6px 10px;
+      margin-top: 5px;
+      border-radius: 5px;
+      border: 1px solid #ccc;
+      width: 100%;
+      max-width: 350px;
+      box-sizing: border-box;
+      font-size: 14px;
+    }
+
+    input[type="checkbox"],
+    input[type="radio"] {
+      width: auto;
+      margin-right: 5px;
+    }
+
+    input[type="submit"],
+    input[type="reset"],
+    button {
+      width: auto;
+      cursor: pointer;
+      background: #0078d4;
+      color: white;
+      border: none;
+      padding: 8px 16px;
+      border-radius: 6px;
+      margin-top: 10px;
+      font-weight: 500;
+    }
+
+    input[type="submit"]:hover,
+    input[type="reset"]:hover {
+      background: #005fa3;
+    }
+
+    fieldset {
+      border: 1px solid #ccc;
+      border-radius: 8px;
+      padding: 15px;
+      margin-top: 20px;
+    }
+
+    legend {
+      font-weight: 600;
+      color: #0078d4;
+    }
+
+    textarea {
+      resize: vertical;
+    }
+
+    br {
+      line-height: 1.2;
+    }
+
+    img {
+      border-radius: 6px;
+      margin-top: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <h1>HTML Tags (Part 3 – Forms & Inputs)</h1>
+
+  <section>
+    <h2>47. Basic Form — &lt;form&gt;</h2>
+    <form action="action.php" method="get">
+      <p>This is an empty basic form structure.</p>
+    </form>
+  </section>
+
+  <section>
+    <h2>48. Form Inputs &lt;input&gt; and &lt;label&gt;</h2>
+    <form action="">
+      <label for="username">Username:</label>
+      <input type="text" id="username" placeholder="Enter username..." />
+      <br><br>
+
+      <label>Email:</label>
+      <input type="email" placeholder="example@gmail.com" />
+      <br><br>
+
+      <label>Password:</label>
+      <input type="password" placeholder="Enter password..." />
+      <br><br>
+
+      <label>Search:</label>
+      <input type="search" placeholder="Search..." />
+      <br><br>
+
+      <label>Number:</label>
+      <input type="number" />
+      <br><br>
+
+      <label>Checkboxes:</label><br>
+      <input type="checkbox" /> Option 1
+      <input type="checkbox" /> Option 2
+      <input type="checkbox" /> Option 3
+      <br><br>
+
+      <label>Color Picker:</label>
+      <input type="color" />
+      <br><br>
+
+      <label>Date:</label>
+      <input type="date" />
+      <br><br>
+
+      <label>URL:</label>
+      <input type="url" placeholder="Paste URL here..." />
+      <br><br>
+
+      <label>Telephone:</label>
+      <input type="tel" placeholder="123-45-678" />
+      <br><br>
+
+      <label>Date & Time:</label>
+      <input type="datetime-local" />
+      <br><br>
+
+      <label>Month:</label>
+      <input type="month" />
+      <br><br>
+
+      <label>Week:</label>
+      <input type="week" />
+      <br><br>
+
+      <label>Time:</label>
+      <input type="time" />
+      <br><br>
+
+      <label>File Upload:</label>
+      <input type="file" />
+      <br><br>
+
+      <input type="hidden" value="hiddenValue" />
+
+      <label>Range:</label>
+      <input type="range" min="0" max="100" />
+      <br><br>
+
+      <label>Image as Button:</label><br>
+      <input type="image" src="assets/Certificate.png" alt="Submit Image" height="150" width="150" />
+      <br><br>
+
+      <label>Radio Buttons:</label><br>
+      <input type="radio" name="rad" /> A
+      <input type="radio" name="rad" /> B
+      <input type="radio" name="rad" /> C
+      <br><br>
+
+      <input type="submit" value="Submit" />
+      <input type="reset" value="Reset" />
+      <br><br>
+
+      <label>Message:</label><br>
+      <textarea rows="5" cols="40" placeholder="Enter your message..."></textarea>
+    </form>
+  </section>
+
+  <section>
+    <h2>49. Fieldset & Legend — &lt;fieldset&gt; &lt;legend&gt;</h2>
+    <form action="action.php">
+      <fieldset>
+        <legend>Account Setup</legend>
+
+        <label for="fname">First Name:</label>
+        <input type="text" id="fname" name="fname" />
+        <br><br>
+
+        <label for="email">Email:</label>
+        <input type="email" id="email" name="email" />
+        <br><br>
+
+        <input type="submit" value="Submit" />
+      </fieldset>
+    </form>
+  </section>
+
+  <section>
+    <h2>50. Datalist — &lt;datalist&gt;</h2>
+    <label for="browser">Choose your browser:</label>
+    <input list="browsers" id="browser" name="browser" placeholder="Type a browser name..." />
+
+    <datalist id="browsers">
+      <option value="Edge"></option>
+      <option value="Firefox"></option>
+      <option value="Chrome"></option>
+      <option value="Opera"></option>
+    </datalist>
+  </section>
+
+  <section>
+    <h2>51. Select Menu — &lt;select&gt; &lt;option&gt; &lt;optgroup&gt;</h2>
+    <label for="cars">Choose a car:</label>
+    <select name="cars" id="cars">
+      <optgroup label="Japanese Cars">
+        <option value="">-- Select --</option>
+        <option value="mazda">Mazda</option>
+        <option value="honda">Honda</option>
+        <option value="ducati">Ducati</option>
+        <option value="kawasaki">Kawasaki</option>
+        <option value="r15">R15</option>
+      </optgroup>
+
+      <optgroup label="Indian Cars">
+        <option value="tata">Tata</option>
+        <option value="sumo">Sumo</option>
+      </optgroup>
+    </select>
+  </section>
+
+</body>
+</html>
